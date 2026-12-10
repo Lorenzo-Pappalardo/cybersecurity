@@ -1,0 +1,48 @@
+===============================================================
+Gobuster v3.8.2
+by OJ Reeves (@TheColonial) & Christian Mehlmauer (@firefart)
+===============================================================
+[+] Url:                     http://blog.thm
+[+] Method:                  GET
+[+] Threads:                 10
+[+] Wordlist:                /usr/share/wordlists/dirb/common.txt
+[+] Negative Status codes:   404
+[+] Exclude Length:          1
+[+] User Agent:              gobuster/3.8.2
+[+] Follow Redirect:         true
+[+] Timeout:                 10s
+===============================================================
+Starting gobuster in directory enumeration mode
+===============================================================
+.hta                 (Status: 403) [Size: 273]
+.htaccess            (Status: 403) [Size: 273]
+.htpasswd            (Status: 403) [Size: 273]
+0                    (Status: 200) [Size: 32028]
+admin                (Status: 200) [Size: 3087]
+atom                 (Status: 200) [Size: 3559]
+dashboard            (Status: 200) [Size: 3087]
+embed                (Status: 200) [Size: 32028]
+favicon.ico          (Status: 200) [Size: 0]
+feed                 (Status: 200) [Size: 3356]
+index.php            (Status: 200) [Size: 32028]
+login                (Status: 200) [Size: 3087]
+N                    (Status: 200) [Size: 32998]
+n                    (Status: 200) [Size: 32998]
+no                   (Status: 200) [Size: 32998]
+note                 (Status: 200) [Size: 32998]
+page1                (Status: 200) [Size: 32028]
+rdf                  (Status: 200) [Size: 3044]
+robots.txt           (Status: 200) [Size: 67]
+rss                  (Status: 200) [Size: 3356]
+rss2                 (Status: 200) [Size: 3356]
+server-status        (Status: 403) [Size: 273]
+w                    (Status: 200) [Size: 28777]
+W                    (Status: 200) [Size: 28777]
+welcome              (Status: 200) [Size: 28777]
+wp-admin             (Status: 200) [Size: 3087]
+wp-content           (Status: 200) [Size: 0]
+wp-includes          (Status: 200) [Size: 42161]
+xmlrpc.php           (Status: 405) [Size: 42]
+===============================================================
+Finished
+===============================================================
