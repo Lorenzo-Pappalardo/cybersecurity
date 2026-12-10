@@ -1,0 +1,11 @@
+kali@kali ~/D/p/blog> mkdir samba-mp
+kali@kali ~/D/p/blog> sudo mount.cifs //$a/BillySMB ./samba-mp/
+Password for root@//10.112.130.163/BillySMB: 
+kali@kali ~/D/p/blog> cd samba-mp/
+kali@kali ~/D/p/b/samba-mp> ls -la
+total 4100
+drwxr-xr-x 2 root root       0 May 26  2020 ./
+drwxrwxr-x 4 kali kali    4096 Dec 10 16:34 ../
+-rwxr-xr-x 1 root root   33378 May 26  2020 Alice-White-Rabbit.jpg*
+-rwxr-xr-x 1 root root    3082 May 26  2020 check-this.png*
+-rwxr-xr-x 1 root root 1236733 May 26  2020 tswift.mp4*
