@@ -1,0 +1,9 @@
+www-data@blog:/var/www/wordpress$ mysql -u wordpressuser -p blog
+mysql -u wordpressuser -p blog
+Enter password: LittleYellowLamp90!@
+select * from wp_users;
+exit;
+ERROR 1064 (42000) at line 2: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'exit' at line 1
+ID      user_login      user_pass       user_nicename   user_email      user_url        user_registered user_activation_key  user_status     display_name
+1       bjoel   $P$BjoFHe8zIyjnQe/CBvaltzzC6ckPcO/      bjoel   nconkl1@outlook.com             2020-05-26 03:52:26 0Billy Joel
+3       kwheel  $P$BedNwvQ29vr1TPd80CDl6WnHyjr8te.      kwheel  zlbiydwrtfjhmuuymk@ttirv.net            2020-05-26 03:57:39          0       Karen Wheeler
